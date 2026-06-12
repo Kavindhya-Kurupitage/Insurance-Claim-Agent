@@ -1,171 +1,343 @@
-# Insurance Claim Agent
+# 🚀 Insurance Claim Agent
 
-An automated agent that monitors your Gmail inbox for insurance claim emails, analyzes them with OpenAI, compares against your policy knowledge base (RAG), and sends a decision email back to the client.
+### AI-Powered Automated Insurance Claim Processing & Decision Engine
 
-## How it works
+<p align="center">
+
+![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-GPT--4o-412991?style=for-the-badge\&logo=openai\&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-Vector%20Database-orange?style=for-the-badge)
+![Gmail](https://img.shields.io/badge/Gmail-Integration-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-Knowledge%20Retrieval-blue?style=for-the-badge)
+
+</p>
+
+---
+
+## 📌 Overview
+
+Insurance Claim Agent is an end-to-end AI-powered claim processing platform that automatically receives insurance claims via email, extracts information from PDFs and images, validates claims against insurance policies using Retrieval-Augmented Generation (RAG), and provides intelligent claim decisions.
+
+The solution significantly reduces manual processing effort while ensuring consistency, transparency, and scalability in claim evaluation workflows.
+
+---
+
+## ✨ Key Features
+
+### 📥 Automated Claim Intake
+
+* Monitors Gmail inbox for new claim submissions
+* Downloads claim attachments automatically
+* Supports both PDF and image-based claims
+
+### 🧠 AI-Powered Document Understanding
+
+* Extracts structured claim data using OpenAI
+* Reads:
+
+  * PDF documents
+  * Scanned PDFs
+  * JPG / PNG images
+  * Handwritten forms
+
+### 🔍 Retrieval-Augmented Validation (RAG)
+
+* ChromaDB vector database
+* Policy knowledge retrieval
+* Context-aware claim validation
+* Explainable decisions with evidence
+
+### ⚖️ Automated Decision Engine
+
+Validates:
+
+✅ Policy status
+
+✅ Coverage limits
+
+✅ Vehicle matching
+
+✅ Submission deadlines
+
+✅ Exclusion clauses
+
+✅ Missing information
+
+### 📧 Automated Customer Communication
+
+* Sends approval notifications
+* Sends review requests
+* Generates professional claim responses
+
+### 📊 Audit & Tracking
+
+* Claim history tracking
+* Decision evidence storage
+* Human-review escalation support
+
+---
+
+## 🏗️ System Architecture
 
 ```mermaid
 flowchart LR
-    A[Gmail Inbox] --> B[Download Attachments]
-    B --> C[Extract PDF / Image Text]
-    C --> D[Parse Claim]
-    D --> E[RAG Policy Lookup]
-    E --> F[OpenAI Decision]
-    F --> G[Send Reply Email]
+
+A[📧 Gmail Inbox]
+--> B[📎 Attachment Processing]
+
+B --> C1[📄 PDF Extraction]
+B --> C2[🖼️ Image OCR]
+
+C1 --> D[🧠 OpenAI Extraction]
+C2 --> D
+
+D --> E[📋 Structured Claim JSON]
+
+E --> F[🔍 ChromaDB RAG]
+
+F --> G[⚖️ Validation Engine]
+
+G --> H1[✅ Approved]
+G --> H2[🟡 Human Review]
+
+H1 --> I[📧 Approval Email]
+H2 --> J[📧 Review Notification]
+
+I --> K[📊 Claim Log]
+J --> K
 ```
 
-1. **Gmail** — Polls for unread claim emails and downloads PDF/image attachments
-2. **Attachments** — Extracts text from PDFs; uses OpenAI Vision for images and scanned PDFs
-3. **Parser** — Combines email body + attachment text into structured claim data
-4. **RAG** — Retrieves relevant policy chunks from ChromaDB
-5. **Decision** — OpenAI decides: Approved / Partially Approved / Denied / Pending Info
-6. **Reply** — Sends a professional decision email to the claimant
+---
 
-## Quick start
+## 🎯 Business Workflow
 
-### 1. Install dependencies
+```mermaid
+flowchart LR
+
+A[Customer Email]
+--> B[Claim Document]
+
+B --> C[AI Extraction]
+
+C --> D[RAG Validation]
+
+D --> E[Decision Engine]
+
+E --> F[Approve]
+E --> G[Review]
+
+F --> H[Reply Email]
+G --> I[Human Reviewer]
+```
+
+---
+
+## 🛠️ Technology Stack
+
+| Layer                | Technology          |
+| -------------------- | ------------------- |
+| AI Models            | OpenAI GPT-4o       |
+| OCR                  | OpenAI Vision       |
+| Backend API          | FastAPI             |
+| Vector Database      | ChromaDB            |
+| Retrieval            | RAG                 |
+| Email Integration    | Gmail API           |
+| Programming Language | Python              |
+| Document Processing  | PyPDF2 / OCR        |
+| Embeddings           | OpenAI Embeddings   |
+| Automation           | Gmail Polling Agent |
+
+---
+
+## 🧠 AI Decision Criteria
+
+The agent evaluates:
+
+### Policy Validation
+
+* Policy existence
+* Policy status
+* Policy ownership
+
+### Claim Validation
+
+* Claim type
+* Claim amount
+* Submission period
+* Coverage eligibility
+
+### Fraud & Risk Signals
+
+* Missing information
+* Suspicious claims
+* Exclusion terms
+* Confidence score
+
+---
+
+## 📂 Project Structure
 
 ```bash
-cd "Insurance_Claim_Agent 2"
+Insurance_Claim_Agent/
+
+├── backend/
+│   └── app.py
+
+├── src/
+│   ├── agent.py
+│   ├── claim_parser.py
+│   ├── decision_engine.py
+│   ├── rag_store.py
+│   ├── email_client.py
+│   └── attachment_processor.py
+
+├── knowledge_base/
+│   ├── motor_claim_policy.md
+│   ├── known_policies.md
+│   └── review_rules.md
+
+├── data/
+│   └── policies/
+
+├── scripts/
+│   ├── ingest_policies.py
+│   └── setup_gmail.py
+
+├── requirements.txt
+├── config.py
+└── main.py
+```
+
+---
+
+## ⚡ Quick Start
+
+### 1️⃣ Clone Repository
+
+```bash
+git clone https://github.com/your-username/Insurance-Claim-Agent.git
+
+cd Insurance-Claim-Agent
+```
+
+### 2️⃣ Create Virtual Environment
+
+```bash
 python -m venv .venv
-.venv\Scripts\activate        # Windows
+
+.venv\Scripts\activate
+```
+
+### 3️⃣ Install Dependencies
+
+```bash
 pip install -r requirements.txt
 ```
 
-### 2. Configure OpenAI
+### 4️⃣ Configure OpenAI
 
-Copy `.env.example` to `.env` and add your API key:
+Create:
 
 ```bash
-copy .env.example .env
+.env
 ```
 
-Edit `.env`:
-
-```
-OPENAI_API_KEY=sk-your-actual-key
+```env
+OPENAI_API_KEY=YOUR_OPENAI_API_KEY
 ```
 
-### 3. Set up Gmail (one-time)
+### 5️⃣ Configure Gmail
 
-1. Go to [Google Cloud Console](https://console.cloud.google.com/)
-2. Create a project (or use existing)
-3. **Enable** the **Gmail API**
-4. **OAuth consent screen** → External → add your Gmail as a **Test user**
-5. **Credentials** → Create **OAuth Client ID** → **Desktop app**
-6. Download the JSON file and save it as:
+```bash
+python scripts/setup_gmail.py
+```
 
-   ```
-   credentials/credentials.json
-   ```
-
-7. Run the OAuth setup (opens browser):
-
-   ```bash
-   python scripts/setup_gmail.py
-   ```
-
-   This saves `credentials/token.json` for future runs.
-
-### 4. Build the RAG database
-
-Add your own policy `.txt` files to `data/policies/` (sample auto, health, and guidelines are included), then:
+### 6️⃣ Build Knowledge Base
 
 ```bash
 python main.py ingest
 ```
 
-### 5. Run the agent
-
-**Continuous polling** (checks inbox every 60 seconds):
+### 7️⃣ Start Agent
 
 ```bash
 python main.py run
 ```
 
-**Single check** (process once and exit):
+---
 
-```bash
-python main.py run --once
-```
+## 🔗 FastAPI Validation API
 
-## Testing
-
-Send yourself an email with subject **"Insurance Claim"** from another account (or the same one). Example body:
-
-```
-Hi,
-
-I am John Smith, policy number AUTO-12345. On March 10, 2026 my car was rear-ended
-at Main St & 5th Ave. Repair estimate is $3,200. I have attached photos and the
-police report.
-
-Thank you,
-John Smith
-```
-
-The agent will parse it, look up auto policy rules, decide, and reply with the outcome.
-
-### Testing with attachments
-
-You can also send claims with **PDF attachments** (police reports, repair estimates) or **images** (photos of handwritten forms, damage, medical bills). The agent will:
-
-- **PDFs with text** — extract text directly
-- **Scanned PDFs** — OCR each page via OpenAI Vision
-- **Images (JPG, PNG, etc.)** — read handwritten/printed text via OpenAI Vision
-
-Example: send an email with subject **"Insurance Claim"**, a short body like *"Please see attached claim form"*, and attach a PDF or photo of the claim details.
-
-## Customization
-
-| Setting | Location |
-|---------|----------|
-| Gmail search query | `GMAIL_CLAIM_QUERY` in `config.py` |
-| Policy documents | `data/policies/*.txt` — re-run `python main.py ingest` after changes |
-| OpenAI model | `OPENAI_MODEL` in `.env` |
-| Vision/OCR model | `OPENAI_VISION_MODEL` in `.env` |
-| Max attachment size | `MAX_ATTACHMENT_SIZE_MB` in `.env` (default 10 MB) |
-| Max PDF pages for OCR | `MAX_PDF_PAGES_FOR_OCR` in `.env` (default 10) |
-| Poll interval | `POLL_INTERVAL_SECONDS` in `.env` |
-
-## Project structure
-
-```
-├── main.py                 # CLI entry point (Gmail agent)
-├── backend/
-│   └── app.py              # FastAPI claim validation API
-├── knowledge_base/         # Markdown policies for the API RAG
-├── config.py               # Settings
-├── src/
-│   ├── agent.py            # Main orchestrator
-│   ├── email_client.py     # Gmail read/send + attachment download
-│   ├── attachment_processor.py  # PDF text + image/scanned OCR
-│   ├── claim_parser.py     # Extract claim from email + attachments
-│   ├── rag_store.py        # ChromaDB vector store
-│   └── decision_engine.py  # LLM decision + reply draft
-├── data/policies/          # Your policy documents (Gmail agent RAG source)
-├── scripts/
-│   ├── setup_gmail.py      # OAuth authorization
-│   └── ingest_policies.py  # Index policies into RAG
-└── credentials/            # Gmail OAuth files (gitignored)
-```
-
-### Run the FastAPI backend (optional)
+Start API:
 
 ```bash
 uvicorn backend.app:app --reload
 ```
 
-Then open http://127.0.0.1:8000/docs to test `/validate-claim`.
+Open Swagger:
 
-## Requirements
+```text
+http://127.0.0.1:8000/docs
+```
 
-- Python 3.10+
-- OpenAI API key
-- Gmail account with Google Cloud OAuth credentials
+Available endpoints:
 
-## Notes
+```http
+POST /validate-claim
 
-- Processed email IDs are stored in `data/processed_emails.json` so the same claim is not handled twice.
-- This is a demo/prototype — review decisions before production use and add human-in-the-loop if needed.
-- For production, use a dedicated claims mailbox and tighten the Gmail search query.
+GET /health
+
+GET /
+```
+
+---
+
+## 📈 Example Output
+
+```json
+{
+  "decision": "APPROVED",
+  "confidence": 0.95,
+  "reasons": [
+    "Policy number found and active",
+    "Vehicle number matches policy",
+    "Amount within coverage limit"
+  ]
+}
+```
+
+---
+
+## 🔒 Production Considerations
+
+* Human-in-the-loop approval
+* Fraud detection models
+* Multi-policy support
+* Secure credential storage
+* Database persistence
+* Audit logging
+* Role-based access control
+
+---
+
+## 🌟 Future Enhancements
+
+* Multi-agent architecture
+* Real-time dashboard
+* Fraud scoring engine
+* WhatsApp claim submissions
+* Customer self-service portal
+* Fine-tuned insurance models
+
+---
+
+## 👨‍💻 Author
+
+**Kavindhya Kurupitage**
+
+AI Engineer | Agentic AI Developer | RAG Systems Engineer
+
+---
+
+### ⭐ If you found this project useful, consider giving it a star.
