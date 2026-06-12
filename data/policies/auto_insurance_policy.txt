@@ -1,0 +1,39 @@
+AUTO INSURANCE POLICY — STANDARD COVERAGE (POL-AUTO-2024)
+
+1. ELIGIBILITY
+   - Policyholder must have an active policy at the time of incident.
+   - Claims must be reported within 30 days of the incident date.
+
+2. COVERED INCIDENTS
+   - Collision with another vehicle or stationary object.
+   - Comprehensive: theft, vandalism, fire, hail, flood (if comprehensive rider active).
+   - Third-party liability up to $500,000 per incident.
+
+3. EXCLUSIONS
+   - Driving under the influence of alcohol or drugs.
+   - Unlicensed or unlisted drivers operating the vehicle.
+   - Racing, off-road use not covered by policy rider.
+   - Wear and tear, mechanical failure, or lack of maintenance.
+   - Intentional damage by the policyholder.
+
+4. DEDUCTIBLES
+   - Collision deductible: $500 (standard) or $1,000 (economy plan).
+   - Comprehensive deductible: $250.
+   - Payout = approved repair/replacement cost minus applicable deductible.
+
+5. DOCUMENTATION REQUIRED
+   - Police report (for accidents involving injury, theft, or third-party damage).
+   - Photos of damage.
+   - Repair estimate from licensed body shop.
+   - Policy number and date/time/location of incident.
+
+6. APPROVAL CRITERIA
+   - APPROVE FULL: All documentation present, incident covered, no exclusions apply.
+   - APPROVE PARTIAL: Covered incident but missing non-critical docs OR damage exceeds
+     coverage cap — pay up to policy limit.
+   - DENY: Exclusion applies, policy inactive, or fraud indicators present.
+   - REQUEST INFO: Missing critical documentation — do not decide until received.
+
+7. COVERAGE LIMITS
+   - Maximum collision payout per claim: $50,000.
+   - Rental car allowance: $40/day, max 14 days, if collision coverage approved.

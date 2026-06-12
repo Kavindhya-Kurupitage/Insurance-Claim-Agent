@@ -1,0 +1,38 @@
+HEALTH INSURANCE POLICY — INDIVIDUAL PLAN (POL-HEALTH-2024)
+
+1. ELIGIBILITY
+   - Active enrollment with premiums paid through incident date.
+   - Pre-existing conditions covered after 12-month waiting period.
+
+2. COVERED SERVICES
+   - Emergency room visits (after $150 copay).
+   - Inpatient hospital stays (80% coinsurance after deductible).
+   - Outpatient surgery at in-network facilities.
+   - Prescription drugs (Tier 1–3 formulary).
+   - Diagnostic imaging (MRI, CT) with prior authorization.
+
+3. EXCLUSIONS
+   - Cosmetic procedures without medical necessity.
+   - Experimental treatments not FDA-approved.
+   - Injuries from illegal activities.
+   - Non-emergency care received out-of-network without referral.
+
+4. DEDUCTIBLES & OUT-OF-POCKET
+   - Annual deductible: $2,000 individual / $4,000 family.
+   - Out-of-pocket maximum: $8,000 individual / $16,000 family.
+
+5. DOCUMENTATION REQUIRED
+   - Itemized medical bills with CPT/ICD codes.
+   - Explanation of Benefits (EOB) from provider if available.
+   - Prior authorization number for procedures requiring it.
+   - Policy/member ID and date of service.
+
+6. APPROVAL CRITERIA
+   - APPROVE FULL: In-network, medically necessary, prior auth obtained if required.
+   - APPROVE PARTIAL: Covered service but out-of-network penalty applies (60% vs 80%).
+   - DENY: Exclusion, no prior auth when required, or service not medically necessary.
+   - REQUEST INFO: Missing bills, codes, or authorization details.
+
+7. SPECIAL RULES
+   - Mental health: 20 outpatient visits/year covered at in-network rates.
+   - Maternity: covered after 10-month enrollment period.

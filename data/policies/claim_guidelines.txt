@@ -1,0 +1,39 @@
+INSURANCE CLAIM PROCESSING GUIDELINES (INTERNAL)
+
+DECISION FRAMEWORK
+Every claim must receive one of: APPROVED, PARTIALLY APPROVED, DENIED, or PENDING INFO.
+
+FRAUD RED FLAGS (auto-deny or escalate)
+- Claim filed before policy effective date.
+- Same incident reported under multiple policy numbers.
+- Inconsistent dates, locations, or amounts across documents.
+- Claim amount disproportionate to described damage.
+- Third-party witness statements contradict claimant account.
+
+RESPONSE TIMELINE
+- Acknowledge receipt within 24 hours (this agent handles auto-reply).
+- Final decision target: 3 business days for straightforward claims.
+- PENDING INFO: allow claimant 14 days to submit missing documents.
+
+EMAIL RESPONSE FORMAT
+1. Greeting with claimant name.
+2. Claim reference (policy number + date received).
+3. Clear decision statement.
+4. Reasoning tied to specific policy clauses.
+5. Approved amount (if applicable) and deductible applied.
+6. Next steps (payment timeline, appeals process, or documents needed).
+7. Professional closing with claims department contact.
+
+APPEALS
+- Claimants may appeal within 30 days of denial.
+- Appeals reviewed by senior adjuster within 10 business days.
+
+COMMON PARTIAL APPROVAL SCENARIOS
+- Repair estimate exceeds coverage cap — pay policy maximum.
+- Some damages covered, some excluded (e.g., aftermarket parts not covered).
+- Shared fault in auto accident — liability percentage applied.
+
+POLICY TYPE DETECTION
+- Keywords "vehicle", "car", "accident", "collision" → Auto policy.
+- Keywords "hospital", "medical", "doctor", "prescription" → Health policy.
+- When unclear, apply the most restrictive applicable policy or request clarification.
